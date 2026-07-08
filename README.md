@@ -73,3 +73,27 @@ These configuration options and secrets will be saved to `~/.openwiki/.env` on y
 OpenWiki supports OpenRouter, Fireworks, Baseten, OpenAI and Anthropic out of the box. By default, there are a few models pre-defined (GLM 5.2, Kimi K2.6, Sonnet 5, etc) but for each inference provider, OpenWiki will allow you to specify your own custom model ID.
 
 If there's an inference provider or model you'd like to see added, please open a PR!
+
+
+## Quick Start Guide
+
+Get running with `openwiki` in under 5 minutes. This tool automates documentation maintenance and generates living documentation for your codebases.
+
+### Installation & First Run
+
+``bash
+# 1. Clone the repository
+git clone https://github.com/netmarti/openwiki.git
+cd openwiki
+
+# 2. Install dependencies (Node.js required)
+npm install
+
+# 3. Initialize configuration
+npm run init
+
+# 4. Run documentation scan on your project
+npm run scan --path ./your-project-folder
+
+# 5. Generate output documentation
+npm run generate
